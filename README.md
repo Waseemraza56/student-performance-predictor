@@ -246,7 +246,7 @@ This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) f
 **Waseem Raza**
 B.Tech CSE (AI/ML), 2nd Year, IILM University
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Waseem%20Raza-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/waseem-raza-86405928a/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Waseem%20Raza-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/waseemraza56/)
 [![GitHub](https://img.shields.io/badge/GitHub-waseemraza56-181717?logo=github&logoColor=white)](https://github.com/waseemraza56)
 
 ⭐ If you found this project helpful, consider giving it a star!
