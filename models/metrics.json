@@ -1,0 +1,29 @@
+{
+  "best_model": "Linear Regression",
+  "mae": 4.008,
+  "rmse": 5.04,
+  "r2": 0.695,
+  "all_models": [
+    {
+      "Model": "Linear Regression",
+      "MAE": 4.008,
+      "RMSE": 5.04,
+      "R2": 0.695,
+      "CV R2 (mean)": 0.692
+    },
+    {
+      "Model": "Random Forest",
+      "MAE": 4.161,
+      "RMSE": 5.046,
+      "R2": 0.695,
+      "CV R2 (mean)": 0.643
+    },
+    {
+      "Model": "Gradient Boosting",
+      "MAE": 4.199,
+      "RMSE": 5.107,
+      "R2": 0.687,
+      "CV R2 (mean)": 0.682
+    }
+  ]
+}

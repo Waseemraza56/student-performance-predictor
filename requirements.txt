@@ -1,0 +1,9 @@
+numpy>=2.0
+pandas>=2.2
+matplotlib>=3.8
+seaborn>=0.13
+# Keep scikit-learn on the same version that trained models/model.pkl
+scikit-learn==1.9.1
+joblib>=1.4
+plotly>=5.20
+streamlit>=1.40
